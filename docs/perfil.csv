@@ -1,0 +1,10 @@
+,count,nunique,tipo,nulos
+company_id,6193,6193,int64,0
+name,6193,6099,object,0
+status,6193,4,object,0
+is_operating,6193,2,bool,0
+is_ai,6193,2,bool,0
+years_since_batch,6193,23,float64,0
+team_size,6085,200,float64,108
+hq_country,6039,89,object,154
+industry,6193,9,object,0
